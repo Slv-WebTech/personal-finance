@@ -98,7 +98,7 @@ docker-compose.yml   MongoDB for development; `--profile app` also runs server +
 
 ## Quick start
 
-Requires **Node.js 22+** and either **Docker** or a local **MongoDB 7**.
+Requires **Node.js 22.24.0+** (or 24.24.0+) and either **Docker** or a local **MongoDB 7**.
 
 ```bash
 # 1. Start MongoDB

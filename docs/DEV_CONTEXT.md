@@ -64,6 +64,6 @@ Start **Phase 7 — Charts & Reports** (see `PROJECT_PLAN.md`): add Recharts to 
 Docker Compose full-stack mode only (above, unverified). No hosted deployment is configured — see `DEPLOYMENT.md`.
 
 ## Environment requirements
-- Node.js 22+ (CI uses 22; 24 used locally) and npm
+- Node.js 22.24.0+ or 24.24.0+ (CI uses 22.24.0) and npm
 - Docker (for MongoDB, or MongoDB 7 installed another way)
 - `server/.env` (gitignored; copy `server/.env.example`, set `JWT_SECRET` to 32+ random characters); optional `client/.env` for `VITE_API_URL` (default `http://localhost:4000/api`)
