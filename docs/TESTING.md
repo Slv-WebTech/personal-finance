@@ -17,7 +17,7 @@
 - Test files run sequentially (`fileParallelism: false` in `server/vitest.config.ts`) because they share one physical test database and reuse fixture emails. The login/register rate limiter is disabled under test (`NODE_ENV=test`).
 
 ## CI
-`.github/workflows/ci.yml` runs on every push and pull request (Node 22):
+`.github/workflows/ci.yml` runs on every push and pull request (Node 22.24.0):
 - **server job:** `mongo:7` service container, `JWT_SECRET` set to a CI-only value, then `npm ci`, `npx tsc --noEmit`, `npm run lint`, `npm test`.
 - **client job:** `npm ci`, `npm run lint`, `npm test`, `npm run build`.
 
